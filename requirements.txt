@@ -1,0 +1,19 @@
+fastapi
+uvicorn
+sqlalchemy
+pymysql
+pydantic
+pydantic[email]
+python-multipart
+python-dotenv
+bcrypt
+PyJWT
+PyPDF2
+# AI / Multimedia dependencies
+langchain
+langchain-openai
+openai
+opencv-python
+openai-whisper
+google-genai>=0.3.0
+imageio-ffmpeg
